@@ -1,7 +1,7 @@
 # 📰 Fake News Detection with BERT  
 
 This project is an **AI-powered Fake News Detector** that classifies news articles as **Fake** or **Real**.  
-It uses a **fine-tuned BERT model** trained on the [WELFake dataset](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) and provides an interactive **Streamlit UI** where users can input text and get predictions.  
+It uses a **fine-tuned distBERT with xgboost model** trained on the [WELFake dataset](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) and provides an interactive **Streamlit UI** where users can input text and get predictions.  
 
 Additionally, the app integrates with **Google Gemini API** to show Gemini’s prediction for the same news, enabling a side-by-side comparison of your model vs. Gemini.  
 
