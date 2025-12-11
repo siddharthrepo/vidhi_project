@@ -1,9 +1,0 @@
-streamlit
-transformers
-torch
-pandas
-numpy
-python-dotenv
-xgboost
-scikit-learn
-google-generativeai

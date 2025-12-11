@@ -4,23 +4,23 @@ import xgboost as xgb
 import json
 from transformers import DistilBertTokenizer, DistilBertModel
 
-# Load artifacts
+
 MODEL_PATH = "artifacts/xgb_fake_news_classifier.json"
 TOKENIZER_PATH = "artifacts/distilbert_tokenizer"
 LABEL_MAP_PATH = "artifacts/label_map.json"
 
-# Load tokenizer
+
 tokenizer = DistilBertTokenizer.from_pretrained(TOKENIZER_PATH)
 
-# Load DistilBERT model (for embeddings)
+
 bert_model = DistilBertModel.from_pretrained("distilbert-base-uncased")
 bert_model.eval()
 
-# Load XGBoost model
+
 xgb_model = xgb.XGBClassifier()
 xgb_model.load_model(MODEL_PATH)
 
-# Load label map
+
 with open(LABEL_MAP_PATH, "r") as f:
     label_map = json.load(f)
 
